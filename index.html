@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koigo: learn to speak Japanese</title>
+<meta name="description" content="Learn Japanese with short lessons, spoken grammar classes and a reason for every mistake. Free, in your browser, no account needed.">
+<meta name="theme-color" content="#1D2C66">
+<meta property="og:title" content="Koigo: learn to speak Japanese">
+<meta property="og:description" content="Learn Japanese with short lessons, spoken grammar classes and a reason for every mistake. Free, in your browser, no account needed.">
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/icon-180.png">
+<link rel="preload" href="/fonts/Gabarito_800ExtraBold.ttf" as="font" crossorigin>
+<link rel="stylesheet" href="/css/site.css">
+<script type="module" src="/js/home.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top"><nav class="wrap" aria-label="Main"><a class="brand" href="/"><img src="/img/koko.svg" alt="" width="42" height="42">Koigo</a><a href="/account/">Account</a><a class="btn small" href="https://koigo.netlify.app/">Open the app</a></nav></header>
+<main id="main">
+<div class="hero"><div class="wrap">
+<div class="hero-text"><h1>Help a small koi climb the river, and learn to speak Japanese on the way.</h1>
+<p>Koigo teaches you to say things out loud, from the first minute. When you get something wrong, it tells you why and what to do next time.</p>
+<div class="start"><a class="btn" href="https://koigo.netlify.app/">Start learning</a><span>Free, in your browser.<br>No account needed.</span></div></div>
+<div class="hero-pic"><div class="phone"><img src="/img/app-river.webp" alt="The Koigo app: Koko the koi swims up a winding river from lesson to lesson" width="780" height="1600"></div>
+<button class="koko" type="button" data-say="koko" aria-label="こんにちは. Hear Koko say hello in Japanese"><b lang="ja">こんにちは</b><img src="/img/koko.svg" alt="" width="205" height="205"></button></div>
+</div></div>
+
+<section class="part"><div class="wrap two">
+<div class="stack"><h2>A mistake is where the lesson starts</h2><p class="lead">Try one. Pick a wrong answer on purpose if you like, because that’s the interesting part.</p><p class="lead">In the app, mistakes wait in a list until you’ve got each one right twice.</p></div>
+<div class="quiz card" id="quiz"><h3>The waiter brings your ramen. How do you say thank you?</h3><div class="quiz" id="picks"></div><div id="why" aria-live="polite"></div></div>
+</div></section>
+
+<section class="part climb"><svg viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path d="M900 -260C300 60 820 260 520 400S250 640 560 760S500 1080 100 1300" fill="none" stroke="var(--water)" stroke-width="190" vector-effect="non-scaling-stroke"/><path d="M900 -260C300 60 820 260 520 400S250 640 560 760S500 1080 100 1300" fill="none" stroke="var(--water-light)" stroke-width="86" opacity=".7" vector-effect="non-scaling-stroke"/></svg>
+<div class="wrap"><h2>What’s along the river</h2><ul class="stops">
+<li><b>100</b><div><h3>Lessons</h3><p class="soft">From “hello” to telling a doctor what hurts. A few minutes each.</p></div></li>
+<li><b>1,056</b><div><h3>Words</h3><p class="soft">Many arrive with a picture, so you learn the thing and not the translation.</p></div></li>
+<li><b>38</b><div><h3>Grammar classes</h3><p class="soft">Hana and Kenji explain out loud, in English and Japanese, and ask you questions.</p></div></li>
+<li><b>236</b><div><h3>Characters</h3><p class="soft">Hiragana, katakana and 144 kanji, stroke by stroke.</p></div></li>
+<li><b>20</b><div><h3>Big tests</h3><p class="soft">One after every five lessons. Below 80%, you get a refresher made from your own mistakes.</p></div></li>
+<li><b>44</b><div><h3>Stories, manga and anime</h3><p class="soft">Short scenes using words you already know. They stop to ask what just happened.</p></div></li>
+</ul></div></section>
+
+<section class="part"><div class="wrap"><h2>Meet everyone</h2><p class="lead">Tap somebody to hear them.</p><ul class="cast">
+<li><button type="button" data-say="koko"><img class="bg-koko" src="/img/koko.svg" alt="" width="84" height="84"><span><b>Koko</b><br>A little koi with a very big plan.<span lang="ja">こんにちは</span><span class="en">Hello</span></span></button></li>
+<li><button type="button" data-say="yuki"><img class="bg-yuki" src="/img/yuki.svg" alt="" width="84" height="84"><span><b>Yuki</b><br>Your friend. Loves trains, ramen and new cafés.<span lang="ja">こんにちは！</span><span class="en">Hello!</span></span></button></li>
+<li><button type="button" data-say="ren"><img class="bg-ren" src="/img/ren.svg" alt="" width="84" height="84"><span><b>Ren</b><br>Works at the café, dreams of being a radio host.<span lang="ja">いただきます。</span><span class="en">Said before eating</span></span></button></li>
+<li><button type="button" data-say="ume"><img class="bg-ume" src="/img/ume.svg" alt="" width="84" height="84"><span><b>Ume</b><br>Runs the corner shop and knows everybody.<span lang="ja">ありがとうございます。</span><span class="en">Thank you</span></span></button></li>
+<li><button type="button" data-say="daichi"><img class="bg-daichi" src="/img/daichi.svg" alt="" width="84" height="84"><span><b>Daichi</b><br>Station guard. Serious about trains being on time.<span lang="ja">おはようございます。</span><span class="en">Good morning</span></span></button></li>
+<li><button type="button" data-say="hana"><img class="bg-hana" src="/img/hana.svg" alt="" width="84" height="84"><span><b>Hana</b><br>Your teacher. Patient, clear, never in a hurry.<span lang="ja">これが一番おいしいです！</span><span class="en">This one is the tastiest!</span></span></button></li>
+<li><button type="button" data-say="kenji"><img class="bg-kenji" src="/img/kenji.svg" alt="" width="84" height="84"><span><b>Kenji</b><br>Your other teacher. Always has a trick for remembering.<span lang="ja">あ、雨が降っています。</span><span class="en">Oh, it’s raining.</span></span></button></li>
+</ul></div></section>
+
+<section class="part"><div class="wrap"><h2>Three ways a day can go</h2><div class="shots" tabindex="0" role="region" aria-label="Pictures of the app">
+<figure><div class="phone"><img loading="lazy" src="/img/app-class.webp" alt="Hana explains how Japanese sounds, with example words on a board" width="780" height="1600"></div><figcaption><h3>Go to class</h3><p class="soft">A teacher talks you through one idea, then you build sentences with it.</p></figcaption></figure>
+<figure><div class="phone"><img loading="lazy" src="/img/app-manga.webp" alt="Two manga panels: Yuki is startled to meet a talking fish" width="780" height="1600"></div><figcaption><h3>Read a manga chapter</h3><p class="soft">Tap a bubble to hear it. At the end you say some of the lines yourself.</p></figcaption></figure>
+<figure><div class="phone"><img loading="lazy" src="/img/app-phrases.webp" alt="A phrasebook page for trains, with lines such as One ticket to Tokyo, please" width="780" height="1600"></div><figcaption><h3>Rehearse your trip</h3><p class="soft">Set your travel date for a weekly pace, and practise trains, food and hotels before you need them.</p></figcaption></figure>
+</div></div></section>
+
+<section class="part fest"><div class="wrap two">
+<div class="stack"><h2>There’s always something on</h2><p class="lead">Cherry blossom week, the star festival, a new challenge every Monday. Finish one and its badge is yours. Drag them, they turn.</p><p class="lead">With an account you can add friends, see how their week is going and cheer for them.</p></div>
+<div class="shelf" id="shelf" aria-hidden="true"></div>
+</div></section>
+
+<section class="part"><div class="wrap"><h2>Good to know</h2><div class="faq">
+<details><summary>Will I be fluent?</summary><p>No app can do that on its own. Finish the river and practise out loud most days, and you should manage travel and simple small talk. For relaxed conversation you’ll also need more words, and real people to talk to.</p></details>
+<details><summary>What does it cost?</summary><p>Nothing. There’s nothing to buy in the app.</p></details>
+<details><summary>Do I need an account?</summary><p>No. Your progress is saved on your device. An account adds a copy online, the same progress on your other devices, and friends. You need to be 18 or older to make one.</p></details>
+<details><summary>Does it work on my phone?</summary><p>Yes, in the browser on your phone, tablet or computer. There’s no app store version yet.</p></details>
+<details><summary>Are the voices real people?</summary><p>No, they’re computer voices. Every character has their own, and each line can also be played slowly. The lessons were written with the help of AI and checked with dictionary tools. If you spot a mistake, please <a href="mailto:darkmode.pty.official@gmail.com">tell us</a>.</p></details>
+<details><summary>How do I delete my account?</summary><p>Sign in on the <a href="/account/">account page</a> and choose “Delete my account”. It happens right away.</p></details>
+</div></div></section>
+
+<div class="wrap end"><img src="/img/koko-gold.svg" alt="" width="190" height="190"><h2>Koko goes when you go</h2><a class="btn" href="https://koigo.netlify.app/">Start learning</a></div>
+</main>
+<footer><div class="wrap">
+<ul><li><a href="/">About Koigo</a></li><li><a href="/account/">Your account</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/accessibility/">Accessibility</a></li><li><a href="/credits/">Credits</a></li><li><a href="mailto:darkmode.pty.official@gmail.com">Contact</a></li></ul>
+<p>Made by DarkMode. The voices are made by a computer: VOICEVOX Nemo, and Kokoro for the teachers’ English.</p>
+</div></footer>
+</body>
+</html>

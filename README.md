@@ -1,0 +1,35 @@
+# Koigo website
+
+The public pages, the account page and the admin pages. The app itself lives in its own project.
+
+There is nothing to build. Put this folder online as it is: on Netlify, drag it onto **Deploys** of its own site.
+
+| | |
+|---|---|
+| `index.html`, `accessibility/`, `credits/` | Public pages |
+| `privacy/`, `terms/` | Written by `npm run legal` in the app’s project, from the same words the app shows. Change them there, not here. |
+| `.well-known/security.txt` | Where to report a security problem. Renew the date in it once a year. |
+| `account/` | Change your profile, download your data, delete your account |
+| `admin/` | Events, badges, reports and people, for admins |
+| `js/config.js` | The Supabase address and publishable key. Both are public. Never put a secret key here. |
+| `_headers` | Security rules for Netlify. If the Supabase address changes, change it here too. |
+
+## Admins
+
+The database decides who is an admin, not this website. It needs `supabase/migrations/20261229000002_admin.sql` from the app's project, once, and `20261229000003_privacy.sql` for the download on the account page. Then, in the SQL Editor, for somebody who already has a Koigo account:
+
+```sql
+insert into private.admins (user_id) select id from auth.users where email = 'you@example.com';
+```
+
+And to take it away again:
+
+```sql
+delete from private.admins where user_id = (select id from auth.users where email = 'you@example.com');
+```
+
+An admin signs in with a code sent by email, so whoever can read that inbox is an admin too. Protect it with two-step verification.
+
+## Credits
+
+Voices: [VOICEVOX Nemo](https://voicevox.hiroshiba.jp/nemo/). Fonts: Gabarito and Zen Maru Gothic, SIL Open Font License 1.1. `vendor/supabase.js` is supabase-js 2.121.0, MIT.
