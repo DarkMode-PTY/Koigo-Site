@@ -1,3 +1,5 @@
+/** Where the website begins. On GitHub that's a folder, on an address of its own it's the top. */
+export const ROOT = new URL('../', import.meta.url).pathname;
 /** Makes an element. Text always goes in as text, never as HTML, so a name like <script> is only ever a name. */
 export function h(tag, props = {}, ...kids) {
   const e = document.createElement(tag);

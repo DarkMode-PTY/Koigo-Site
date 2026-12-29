@@ -1,8 +1,8 @@
-@font-face { font-family: Gab; font-weight: 400; src: url(/fonts/Gabarito_400Regular.ttf); font-display: swap; }
-@font-face { font-family: Gab; font-weight: 700; src: url(/fonts/Gabarito_700Bold.ttf); font-display: swap; }
-@font-face { font-family: Gab; font-weight: 800; src: url(/fonts/Gabarito_800ExtraBold.ttf); font-display: swap; }
-@font-face { font-family: Zen; font-weight: 700; src: url(/fonts/ZenMaru-Bold.ttf); font-display: swap; unicode-range: U+3000-30FF, U+4E00-9FFF, U+FF00-FFEF; }
-@font-face { font-family: Zen; font-weight: 900; src: url(/fonts/ZenMaru-Black.ttf); font-display: swap; unicode-range: U+3000-30FF, U+4E00-9FFF, U+FF00-FFEF; }
+@font-face { font-family: Gab; font-weight: 400; src: url(../fonts/Gabarito_400Regular.ttf); font-display: swap; }
+@font-face { font-family: Gab; font-weight: 700; src: url(../fonts/Gabarito_700Bold.ttf); font-display: swap; }
+@font-face { font-family: Gab; font-weight: 800; src: url(../fonts/Gabarito_800ExtraBold.ttf); font-display: swap; }
+@font-face { font-family: Zen; font-weight: 700; src: url(../fonts/ZenMaru-Bold.ttf); font-display: swap; unicode-range: U+3000-30FF, U+4E00-9FFF, U+FF00-FFEF; }
+@font-face { font-family: Zen; font-weight: 900; src: url(../fonts/ZenMaru-Black.ttf); font-display: swap; unicode-range: U+3000-30FF, U+4E00-9FFF, U+FF00-FFEF; }
 
 /* The app's colours: river mist behind, indigo for structure and text, koi red for the one thing to press. */
 :root {

@@ -1,6 +1,9 @@
 import { SUPABASE_KEY, SUPABASE_URL } from './config.js';
 import { h, field } from './dom.js';
 
+// Nobody may show the account or admin page inside a page of their own, where a click could be tricked out of somebody.
+if (window.top !== window.self) { document.body.replaceChildren(); throw new Error('not inside another page'); }
+
 export const db = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY, { auth: { storageKey: 'koigo-site', detectSessionInUrl: false } });
 
 /** What went wrong, in words somebody can do something about. */

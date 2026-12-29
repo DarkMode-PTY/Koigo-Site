@@ -2,7 +2,7 @@
 import { ICONS, METAL, PATHS } from './art.js';
 import { call, person, signIn, signOut, words } from './api.js';
 import { badge3d, face } from './badge.js';
-import { ask, day, field, h } from './dom.js';
+import { ask, day, field, h, ROOT } from './dom.js';
 
 const app = document.querySelector('#app'), title = (t = 'Admin') => h('h1', {}, t);
 const METRICS = { points: 'points', lessons: 'lessons finished', spoken: 'things said out loud', right: 'right answers', reviews: 'old words remembered', games: 'games played', letters: 'characters practised', stories: 'stories or shows', scenes: 'manga or anime scenes', classes: 'grammar classes', tests: 'big tests passed', days: 'days practised' };
@@ -14,7 +14,7 @@ let tab = 'home', panel, open = 0;
 async function start() {
   try {
     const me = await person(); if (!me) return app.replaceChildren(title(), h('div', { class: 'narrow' }, signIn(start, 'For the people who run Koigo.')));
-    if (!(await call('am_i_admin'))) return app.replaceChildren(title('This isn’t open to you'), h('p', {}, `${me.email} isn’t an admin.`), h('div', { class: 'row' }, h('a', { class: 'btn', href: '/account/' }, 'Go to your account'), h('button', { class: 'btn quiet', onclick: async () => { await signOut(); void start(); } }, 'Sign out')));
+    if (!(await call('am_i_admin'))) return app.replaceChildren(title('This isn’t open to you'), h('p', {}, `${me.email} isn’t an admin.`), h('div', { class: 'row' }, h('a', { class: 'btn', href: ROOT + 'account/' }, 'Go to your account'), h('button', { class: 'btn quiet', onclick: async () => { await signOut(); void start(); } }, 'Sign out')));
     shell(me);
   } catch (e) { app.replaceChildren(title(), h('p', { class: 'note bad', role: 'alert' }, words(e)), h('div', { class: 'row' }, h('button', { class: 'btn', onclick: start }, 'Try again'), h('button', { class: 'btn quiet', onclick: async () => { await signOut(); void start(); } }, 'Sign out'))); }
 }

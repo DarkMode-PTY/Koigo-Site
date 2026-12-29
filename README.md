@@ -2,7 +2,9 @@
 
 The public pages, the account page and the admin pages. The app itself lives in its own project.
 
-There is nothing to build. Put this folder online as it is: on Netlify, drag it onto **Deploys** of its own site.
+There is nothing to build. GitHub Pages serves the `main` branch as it is, at https://darkmode-pty.github.io/Koigo-Site/, and every push updates it. Switch it on under **Settings, Pages**: deploy from a branch, `main`, `/ (root)`.
+
+Links are relative, so the website also works on an address of its own. Only `404.html` names the folder `/Koigo-Site/`: change it there if the address changes.
 
 | | |
 |---|---|
@@ -12,7 +14,9 @@ There is nothing to build. Put this folder online as it is: on Netlify, drag it 
 | `account/` | Change your profile, download your data, delete your account |
 | `admin/` | Events, badges, reports and people, for admins |
 | `js/config.js` | The Supabase address and publishable key. Both are public. Never put a secret key here. |
-| `_headers` | Security rules for Netlify. If the Supabase address changes, change it here too. |
+| `.nojekyll` | Tells GitHub to serve the files as they are. |
+
+The security rules are in the `Content-Security-Policy` line at the top of every page. If the Supabase address changes, change it there too.
 
 ## Admins
 

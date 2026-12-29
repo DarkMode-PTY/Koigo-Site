@@ -1,9 +1,9 @@
 import { badge3d } from './badge.js';
-import { h } from './dom.js';
+import { h, ROOT } from './dom.js';
 
 // Every clip is fetched and unpacked as soon as the page is there, so a tap is heard at once.
 let ctx = null; const clips = new Map();
-const load = (id) => { if (!clips.has(id)) clips.set(id, fetch(`/sound/${id}.m4a`).then((r) => r.arrayBuffer())); return clips.get(id); };
+const load = (id) => { if (!clips.has(id)) clips.set(id, fetch(`${ROOT}sound/${id}.m4a`).then((r) => r.arrayBuffer())); return clips.get(id); };
 let playing = null;
 async function say(id, el) {
   ctx ??= new AudioContext(); void ctx.resume(); playing?.stop();
